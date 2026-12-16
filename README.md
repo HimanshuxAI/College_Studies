@@ -13,6 +13,7 @@ Consolidated university study library. Every course keeps generated exam notes i
 | Cloud Foundation | 23CSE3014 | 1-5 | PDF-based + PPT-based variants |
 | Internet of Things | 23CSE3013 | 1-5 | Markdown + PDF |
 | Software Engineering | 23CSE2003 | 1-5 | Markdown + PDF |
+| Database Management System | 23CSE2022 | 1-5 | Markdown + PDF |
 
 ## Extras
 
